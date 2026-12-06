@@ -1,5 +1,77 @@
 [
   {
+    "id": 834,
+    "title": "Upcoming York City activists rally against initiative to raze and rebuild public housing",
+    "url": "https://railfansday.github.io/artikelsemuagemini/artikel/upcoming-york-city-activists-rally-against-initiative-to-raze-and-834.html",
+    "source_link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+    "image": null,
+    "category": "General",
+    "sentiment": "📈 Bullish",
+    "source": "Theguardian",
+    "published": "2026-12-06T00:43:28",
+    "snippet": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housingDozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, o"
+  },
+  {
+    "id": 833,
+    "title": "Industry News: Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+    "url": "https://railfansday.github.io/artikelsemuagemini/artikel/industry-news-tigers-zoo-escape-in-india-prompts-search-using-dro-833.html",
+    "source_link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+    "image": null,
+    "category": "General",
+    "sentiment": "⚖️ Neutral",
+    "source": "Theguardian",
+    "published": "2026-12-06T03:26:31",
+    "snippet": "Industry observers note that blood and live goats placed as bait to lure major cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two peopleIndia’s sout"
+  },
+  {
+    "id": 832,
+    "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+    "url": "https://railfansday.github.io/artikelsemuagemini/artikel/albanese-vows-to-contest-2028-federal-election-amid-labor-disquie-832.html",
+    "source_link": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+    "image": null,
+    "category": "General",
+    "sentiment": "⚖️ Neutral",
+    "source": "Theguardian",
+    "published": "2026-12-06T01:39:25",
+    "snippet": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic updateGet our daily political email, free app or daily news p"
+  },
+  {
+    "id": 831,
+    "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+    "url": "https://railfansday.github.io/artikelsemuagemini/artikel/human-remains-found-in-search-for-missing-surfer-after-suspected--831.html",
+    "source_link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+    "image": null,
+    "category": "General",
+    "sentiment": "⚠️ Warning",
+    "source": "Theguardian",
+    "published": "2026-12-06T02:05:51",
+    "snippet": "Industry observers note that police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on SundayGet our breaking news email"
+  },
+  {
+    "id": 830,
+    "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+    "url": "https://railfansday.github.io/artikelsemuagemini/artikel/wilson-government-weighs-cancellation-of-melbourne-suburban-rail--830.html",
+    "source_link": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+    "image": null,
+    "category": "General",
+    "sentiment": "⚖️ Neutral",
+    "source": "Theguardian",
+    "published": "2026-12-06T03:55:29",
+    "snippet": "Sir Rod Eddington to lead review into controversial transport development as latest premier Jess Wilson asks whether SRL is in Victoria’s best interestsGet our daily political email, free app or daily"
+  },
+  {
+    "id": 829,
+    "title": "Surfer dies in shark attack in eastern Australia",
+    "url": "https://railfansday.github.io/artikelsemuagemini/artikel/surfer-dies-in-shark-attack-in-eastern-australia-829.html",
+    "source_link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+    "category": "General",
+    "sentiment": "⚠️ Warning",
+    "source": "Co",
+    "published": "2026-12-06T03:04:45",
+    "snippet": "The attack occurred at Handkerchief beach, near Narooma Latest South Wales. A surfer has died after being attacked by a shark off Handkerchief Beach in Narooma, eastern Australia. In a recent developm"
+  },
+  {
     "id": 828,
     "title": "Tech Report: Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
     "url": "https://railfansday.github.io/artikelsemuagemini/artikel/tech-report-chicago-man-arrested-in-michigan-after-allegedly-acti-828.html",
