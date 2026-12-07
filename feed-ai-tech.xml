@@ -4,8 +4,14 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemuagemini/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 23:49:21 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:43:27 -0000</lastBuildDate>
     
+            <item>
+                <title>I let an AI agent organise my life and it became weirdly protective of me</title>
+                <link>https://railfansday.github.io/artikelsemuagemini/artikel/i-let-an-ai-agent-organise-my-life-and-it-became-weirdly-protecti-900.html</link>
+                <guid>https://railfansday.github.io/artikelsemuagemini/artikel/i-let-an-ai-agent-organise-my-life-and-it-became-weirdly-protecti-900.html</guid>
+                <description>I set up my AI agent as my personal meal planner - every day is sorted for food. I'm watching a cursor whizzing around my laptop screen. But I'm not touching the keyboard or the mouse - a robot is operating the machine on its own. It's clicking buttons on a website, filling my na...</description>
+            </item>
             <item>
                 <title>UK business secretary rejects calls for latest law to regulate AI</title>
                 <link>https://railfansday.github.io/artikelsemuagemini/artikel/uk-business-secretary-rejects-calls-for-latest-law-to-regulate-ai-859.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemuagemini/artikel/breaking-china-proposes-emotions-kill-switch-for-robot-companions-647.html</link>
                 <guid>https://railfansday.github.io/artikelsemuagemini/artikel/breaking-china-proposes-emotions-kill-switch-for-robot-companions-647.html</guid>
                 <description>Sources indicate that proposed fresh rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machine...</description>
-            </item>
-            <item>
-                <title>Tech companies glitch urgent call for advanced security over AI threat</title>
-                <link>https://railfansday.github.io/artikelsemuagemini/artikel/tech-companies-glitch-urgent-call-for-advanced-security-over-ai-t-633.html</link>
-                <guid>https://railfansday.github.io/artikelsemuagemini/artikel/tech-companies-glitch-urgent-call-for-advanced-security-over-ai-t-633.html</guid>
-                <description>Some of the world's biggest tech companies have urged organisations to patch their security systems "as soon as possible". OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger standards of encryption - the technology used to keep data like...</description>
             </item>
 </channel>
 </rss>
