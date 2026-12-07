@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemuagemini/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 05:43:27 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:08:52 -0000</lastBuildDate>
     
+            <item>
+                <title>Breaking: Nvidia shares fall further as Huang's affair delays financial filing</title>
+                <link>https://railfansday.github.io/artikelsemuagemini/artikel/breaking-nvidia-shares-fall-further-as-huangs-affair-delays-finan-913.html</link>
+                <guid>https://railfansday.github.io/artikelsemuagemini/artikel/breaking-nvidia-shares-fall-further-as-huangs-affair-delays-finan-913.html</guid>
+                <description>What we learned from Jensen Huang's tense Senate hearing. Nvidia shares plunged after the chipmaker delayed its quarterly financial filing following the scandal surrounding chief executive Jensen Huang. Nvidia shares fell as much as 7% on Monday before recovering slightly, follow...</description>
+            </item>
             <item>
                 <title>Tech Report: India wants to be a chip powerhouse. What's standing in its way?</title>
                 <link>https://railfansday.github.io/artikelsemuagemini/artikel/tech-report-india-wants-to-be-a-chip-powerhouse-whats-standing-in-904.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemuagemini/artikel/trumps-nvidia-intervention-shows-disdain-for-voters-corruption-co-452.html</link>
                 <guid>https://railfansday.github.io/artikelsemuagemini/artikel/trumps-nvidia-intervention-shows-disdain-for-voters-corruption-co-452.html</guid>
                 <description>Recent findings suggest that the president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15mIf the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’...</description>
-            </item>
-            <item>
-                <title>Breaking: Trump's accounts traded Nvidia shares 44 times this year, records show</title>
-                <link>https://railfansday.github.io/artikelsemuagemini/artikel/breaking-trumps-accounts-traded-nvidia-shares-44-times-this-year--208.html</link>
-                <guid>https://railfansday.github.io/artikelsemuagemini/artikel/breaking-trumps-accounts-traded-nvidia-shares-44-times-this-year--208.html</guid>
-                <description>Donald Trump's investment portfolios have bought or sold shares in chipmaker Nvidia at least 44 times this year, a review of the US president's financial disclosures reveals. Trump's most recent public declarations of his investment trading show that between January and September...</description>
             </item>
 </channel>
 </rss>
